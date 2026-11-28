@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROVIA | Bus Transportation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<style>
+  .hero-image {
+    display: block; width: 100%; max-width: 520px; height: auto;
+    object-fit: contain; border-radius: 18px;
+  }
+  .destination-image {
+    display: block; width: 100%; height: 190px; object-fit: cover;
+  }
+  @media (max-width: 700px) {
+    .hero-image { max-width: 100%; }
+  }
+</style>
+
+</head>
+<body>
+
+<div class="top">
+  <header class="wrap nav">
+    <a href="index.html" class="logo">.ROVIA</a>
+    <button class="menu-btn" aria-label="Toggle menu" onclick="document.getElementById('menu').classList.toggle('open')">Menu</button>
+    <ul id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="index.html#routes">Routes</a></li>
+      <li><a href="index.html#fleet">Our Fleet</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="index.html#search" class="btn">Book a Trip</a></li>
+    </ul>
+  </header>
+
+  <div class="wrap hero" id="home">
+    <div>
+      <p class="eyebrow" style="color:var(--gold)">Bus Transportation · Every Mile, A Memory</p>
+      <h1>Your Journey Begins Here.</h1>
+      <p class="sub">Travel comfortably. Arrive confidently. Create memories along the way.</p>
+      <a href="#search" class="btn">Plan Your Trip</a>
+    </div>
+    <div class="art">
+      <img src="ALOGO.svg" alt="ROVIA — Every Mile, A Memory" class="hero-image">
+    </div>
+  </div>
+<div class="route-strip" aria-label="Our routes"><span>Baguio</span><span>Manila</span><span>Tagaytay</span><span>Batangas</span></div>
+</div>
+
+<div class="wrap search-wrap" id="search">
+  <div class="search">
+    <h3>Where would you like to go?</h3>
+    <form onsubmit="return false">
+      <div><label for="from">From</label><input id="from" type="text" placeholder="Choose departure city"></div>
+      <div><label for="to">To</label><input id="to" type="text" placeholder="Choose destination"></div>
+      <div><label for="date">Travel date</label><input id="date" type="text" placeholder="Select your date" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'"></div>
+      <button class="btn" type="submit">Search Journeys →</button>
+    </form>
+  </div>
+</div>
+
+<section id="routes">
+  <div class="wrap">
+    <p class="eyebrow">Our Routes</p>
+    <h2>Featured Destinations</h2>
+    <p class="lead">Have an upcoming trip? We have it all for you!</p>
+
+    <div class="dest-grid">
+      <article class="card">
+        <img src="baguio.jpg" alt="Mountain city of Baguio" class="destination-image">
+        <div class="body"><h3>Baguio</h3><p>Mountain escapes and cool weather.</p></div>
+      </article>
+      <article class="card">
+        <img src="mnl.jpg" alt="Manila waterfront skyline" class="destination-image">
+        <div class="body"><h3>Manila</h3><p>City connections and everyday travel.</p></div>
+      </article>
+      <article class="card">
+        <img src="tagaytay.jpg" alt="Taal Volcano viewed from Tagaytay" class="destination-image">
+        <div class="body"><h3>Tagaytay</h3><p>Relaxing trips and scenic views.</p></div>
+      </article>
+      <article class="card">
+        <img src="btg.jpg" alt="Scenic view of Batangas and Taal Volcano" class="destination-image">
+        <div class="body"><h3>Batangas</h3><p>Coastal destinations and local travel.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="fleet" id="fleet">
+  <div class="wrap">
+    <p class="eyebrow">Our Fleet</p>
+    <h2>Choose How You Travel</h2>
+
+    <div class="fleet-grid">
+      <article class="card">
+        <svg viewBox="0 0 320 180" role="img" aria-label="Standard class bus">
+          <rect width="320" height="180" fill="#e6edff"/><rect y="140" width="320" height="40" fill="#c5d3f7"/>
+          <rect x="16" y="18" width="288" height="102" rx="22" fill="#2f6bff"/>
+          <g fill="#f5f1e7"><rect x="34" y="40" width="42" height="30" rx="6"/><rect x="84" y="40" width="42" height="30" rx="6"/><rect x="134" y="40" width="42" height="30" rx="6"/><rect x="184" y="40" width="42" height="30" rx="6"/><rect x="238" y="36" width="52" height="38" rx="8"/></g>
+          <g fill="#0a1b4d"><circle cx="85" cy="128" r="22"/><circle cx="215" cy="128" r="22"/></g>
+        </svg>
+        <div class="body"><h3>Standard Class</h3><p>Affordable and comfortable travel.</p></div>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 320 180" role="img" aria-label="Premium class bus">
+          <rect width="320" height="180" fill="#e6edff"/><rect y="140" width="320" height="40" fill="#c5d3f7"/>
+          <rect x="16" y="18" width="288" height="102" rx="22" fill="#ffc20e"/><rect x="16" y="82" width="288" height="7" fill="#d99a00"/>
+          <g fill="#f5f1e7"><rect x="34" y="40" width="42" height="30" rx="6"/><rect x="84" y="40" width="42" height="30" rx="6"/><rect x="134" y="40" width="42" height="30" rx="6"/><rect x="184" y="40" width="42" height="30" rx="6"/><rect x="238" y="36" width="52" height="38" rx="8"/></g>
+          <g fill="#0a1b4d"><circle cx="85" cy="128" r="22"/><circle cx="215" cy="128" r="22"/></g>
+        </svg>
+        <div class="body"><h3>Premium Class</h3><p>Enhanced comfort and spacious seating.</p></div>
+      </article>
+      <article class="card">
+        <svg viewBox="0 0 320 180" role="img" aria-label="Executive class bus">
+          <rect width="320" height="180" fill="#e6edff"/><rect y="140" width="320" height="40" fill="#c5d3f7"/>
+          <rect x="16" y="18" width="288" height="102" rx="22" fill="#0a1b4d"/><rect x="16" y="82" width="288" height="6" fill="#ffc20e"/>
+          <g fill="#ffc20e"><rect x="34" y="40" width="42" height="30" rx="6"/><rect x="84" y="40" width="42" height="30" rx="6"/><rect x="134" y="40" width="42" height="30" rx="6"/><rect x="184" y="40" width="42" height="30" rx="6"/><rect x="238" y="36" width="52" height="38" rx="8"/></g>
+          <g fill="#2f6bff"><circle cx="85" cy="128" r="22"/><circle cx="215" cy="128" r="22"/></g>
+        </svg>
+        <div class="body"><h3>Executive Class</h3><p>A more exclusive travel experience.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="services">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold)">Why Choose ROVIA</p>
+    <h2>Travel That Feels Considered</h2>
+
+    <div class="why-grid">
+      <div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffc20e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+        <h3>Safety First</h3><p>Prioritizing passenger safety throughout every journey.</p>
+      </div>
+      <div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffc20e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/></svg></div>
+        <h3>Passenger Comfort</h3><p>Designed around a comfortable travel experience.</p>
+      </div>
+      <div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffc20e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Reliable Service</h3><p>Convenient schedules and dependable service.</p>
+      </div>
+      <div>
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffc20e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.6-6-11a6 6 0 0112 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></div>
+        <h3>Connected Destinations</h3><p>Connecting passengers to the places that matter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="index.html" class="logo">.ROVIA</a>
+        <p class="tag">Every Mile, A Memory.</p>
+        <p>Making every journey comfortable, meaningful, and memorable.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="index.html#routes">Our Routes</a></li><li><a href="index.html#fleet">Our Fleet</a></li></ul>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">FAQs</a></li><li><a href="#">Travel Guidelines</a></li><li><a href="#">Privacy Policy</a></li></ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 .ROVIA Transportation. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
